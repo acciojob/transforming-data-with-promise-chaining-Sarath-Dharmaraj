@@ -42,10 +42,6 @@ btn.addEventListener('click', () => {
 	intialPromise()
 .then(data => {
 	output.textContent = `Result: ${data}`;
-	return fifthPromise(data)
-})
-.then(data => {
-	output.textContent = `Result: ${data}`;
 	return secondPromise(data)
 })
 .then(data => {
